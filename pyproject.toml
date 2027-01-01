@@ -1,0 +1,27 @@
+[project]
+name = "pyspark-2027-signals"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ahmed Mabrouk", email = "ahmedmabrouk435@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pyspark>=4.3.0",
+    "python-dotenv>=1.2.5",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+pyspark-2027-signals = "pyspark_2027_signals:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]

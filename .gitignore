@@ -1,0 +1,20 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.ipynb
+
+# Data & Lakehouse local
+data/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Environment / IDE
+.env
+.idea/
+.vscode/
